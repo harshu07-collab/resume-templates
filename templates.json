@@ -1,0 +1,11 @@
+[
+  {
+    "id": "modern-ivy",
+    "name": "Modern Ivy",
+    "category": "Modern",
+    "description": "Clean layout for tech roles",
+    "accent": "teal",
+    "preview_url": "https://via.placeholder.com/300x400.png",
+    "download_url": "https://example.com/sample.pdf"
+  }
+]
